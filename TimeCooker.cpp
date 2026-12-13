@@ -9,7 +9,6 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et TimeCookerDSP::SetParam pour ne pas dupliquer les infos ?
 TimeCooker::TimeCooker(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(TeCr_kNumParams, kNumPresets))
 {
   GetParam(TeCr_kRate)->InitInt("Rate", 2048, 0, 4095);

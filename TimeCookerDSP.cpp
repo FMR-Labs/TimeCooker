@@ -231,9 +231,7 @@ void TimeCookerDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrames
 	
     for (int c = 0; c < nChans; c++)
     {
-      const float input = inputs[c][s];
-	  //if( c > 1 )	output = input;
-	  //else
+      const float input = static_cast<float>(inputs[c][s]);
 
       if( params.footSw2 == 1 )
 	  {

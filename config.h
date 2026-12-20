@@ -1,7 +1,7 @@
 #define PLUG_NAME "Time Cooker"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010000
-#define PLUG_VERSION_STR "1.0.0"
+#define PLUG_VERSION_HEX 0x00010001
+#define PLUG_VERSION_STR "1.0.1"
 #define PLUG_UNIQUE_ID 'TeCr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
@@ -38,6 +38,11 @@
 #define AUV2_VIEW_CLASS_STR "TimeCooker_View"
 
 #define VST3_SUBCATEGORY "Fx|Modulation"
+
+#define CLAP_MANUAL_URL "https://github.com/FMR-Labs/TimeCooker"
+#define CLAP_SUPPORT_URL "https://github.com/FMR-Labs/TimeCooker"
+#define CLAP_DESCRIPTION "Four classic modulation effects with two tremolos"
+#define CLAP_FEATURES "audio-effect", "chorus", "flanger", "phaser", "tremolo", "mono", "stereo"
 
 #define APP_NUM_CHANNELS 2
 #define APP_N_VECTOR_WAIT 0

@@ -54,12 +54,12 @@ public:
     float MixModDry = 0.5f;
 	float MixModWet = 0.5f;
     unsigned short int type = 0;
-    float tremolo = 0.25f;
+    int tremolo = 1024;
 	unsigned char TypeShape = _SINUS_;
-    unsigned short int mode = 0;
-	unsigned short int sync = 1;
-    unsigned short int footSw1 = 1;
-    unsigned short int footSw2 = 0;
+    unsigned char mode = 0;
+	unsigned char sync = 1;
+    int footSw1 = 1;
+    int footSw2 = 0;
   };
 
   TimeCookerDSP();

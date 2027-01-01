@@ -1,16 +1,16 @@
 #define PLUG_NAME "Time Cooker"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010001
-#define PLUG_VERSION_STR "1.0.1"
+#define PLUG_VERSION_HEX 0x00010002
+#define PLUG_VERSION_STR "1.0.2"
 #define PLUG_UNIQUE_ID 'TeCr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
 #define PLUG_EMAIL_STR "FMRLabsVST@gmail.com"
-#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR"
+#define PLUG_COPYRIGHT_STR "Copyright 2027 FMR"
 #define PLUG_CLASS_NAME TimeCooker
 
-#define BUNDLE_NAME "Time Cooker"
-#define BUNDLE_MFR "FMR-Labs"
+#define BUNDLE_NAME "TimeCooker"
+#define BUNDLE_MFR "FMRLabs"
 #define BUNDLE_DOMAIN "com"
 
 #define SHARED_RESOURCES_SUBPATH "Time Cooker"

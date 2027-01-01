@@ -3,18 +3,24 @@
 #include "IControls.h"
 #include "../FMR_Library/FMR_Pedal/PedalFactory.h"
 
+#ifdef __APPLE__
+  #include "mac_assets.h"
+  #define LOAD_BMP(file, data, n)     pGraphics->LoadBitmap(file, data, sizeof(data), n)
+#else
+  #define LOAD_BMP(file, data, n)     pGraphics->LoadBitmap(file, n)
+#endif
+
 void TimeCookerGUI::Build(iplug::igraphics::IGraphics* pGraphics, float x, float y, int slot, bool displayLed)
 {
 	using namespace iplug::igraphics;
 
-//	const IBitmap knobBitmap = pGraphics->LoadBitmap(KNOB_FN, 101);
-	const IBitmap knobBitmap   = pGraphics->LoadBitmap(KNOB_NUM_FN, 101);
-	const IBitmap rotaryBitmap = pGraphics->LoadBitmap(ROTARY_4_FN, 4);
-	const IBitmap switchBitmap = pGraphics->LoadBitmap(SWITCH_H_FN, 3);
-	const IBitmap footswBitmap = pGraphics->LoadBitmap(FOOTSW_FN, 2);
-	const IBitmap boitierBitmap = pGraphics->LoadBitmap(BOITIER_FN, 1);
+	const IBitmap knobBitmap = LOAD_BMP(KNOB_NUM_FN, kKnobNum, 101);
+	const IBitmap rotaryBitmap = LOAD_BMP(ROTARY_4_FN, kRotary4, 4);
+	const IBitmap switchBitmap = LOAD_BMP(SWITCH_H_FN, kSwitchH, 3);
+	const IBitmap footswBitmap = LOAD_BMP(FOOTSW_FN, kFootSw, 2);
+	const IBitmap boitierBitmap = LOAD_BMP(BOITIER_FN, kBoitier, 1);
 
-	const IBitmap fondBitmap = pGraphics->LoadBitmap(TIMECOOKER_FN, 1);
+	const IBitmap fondBitmap = LOAD_BMP(TIMECOOKER_FN, kTimeCooker, 1);
 
 	auto at = [&](const IRECT& r) { return r.GetTranslated(x, y); };
 
